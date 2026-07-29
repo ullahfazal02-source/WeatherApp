@@ -34,6 +34,6 @@ async function chechwheather(city) {
 
 btn.addEventListener("click",()=>{
     chechwheather(input.value);
-    console.log("hello")
+    // console.log("hello")
 })
 
